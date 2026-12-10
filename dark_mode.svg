@@ -29,26 +29,27 @@
 <tspan x="20" y="430">                                        .</tspan>
 <tspan x="20" y="450">           .</tspan>
 </text>
-<text x="471" y="40" fill="#c9d1d9">
-<tspan x="471" y="40">robert@canciu<tspan class="dots"> -————————————————————————————————————————-—-</tspan></tspan>
-<tspan x="471" y="60"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> ............................................ </tspan><tspan class="value">Windows</tspan></tspan>
-<tspan x="471" y="80"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ..................... </tspan><tspan class="value">3 years, 9 months, 20 days</tspan></tspan>
-<tspan x="471" y="100"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">&quot;Lucian Blaga&quot; University of Sibiu</tspan></tspan>
-<tspan x="471" y="120"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">MSc, Advanced Computing Systems</tspan></tspan>
-<tspan x="471" y="140"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">IntelliJ IDEA, Visual Studio, VS Code</tspan></tspan>
-<tspan x="471" y="160"><tspan class="dots">.</tspan></tspan>
-<tspan x="471" y="180"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="dots"> ....... </tspan><tspan class="value">Python, C++, Java, C#, JS</tspan></tspan>
-<tspan x="471" y="200"><tspan class="dots">. </tspan><tspan class="key">Languages.Computer</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">HTML, CSS, GLSL, Batch</tspan></tspan>
-<tspan x="471" y="220"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="dots"> ...................... </tspan><tspan class="value">Romanian, English</tspan></tspan>
-<tspan x="471" y="240"><tspan class="dots">.</tspan></tspan>
-<tspan x="471" y="260"><tspan class="dots">. </tspan><tspan class="key">Interests.Software</tspan>:<tspan class="dots"> ....... </tspan><tspan class="value">AI, Compression, 3D Graphics</tspan></tspan>
-<tspan x="471" y="280"><tspan class="dots">. </tspan><tspan class="key">Projects.Featured</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">LZ77 Steganography, Solar System</tspan></tspan>
-<tspan x="471" y="300"><tspan class="dots">.</tspan></tspan>
-<tspan x="471" y="320">- Contact<tspan class="dots"> -————————————————————————————————————————————-—-</tspan></tspan>
-<tspan x="471" y="340"><tspan class="dots">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dots"> ................................... </tspan><tspan class="value">1Robert12002</tspan></tspan>
-<tspan x="471" y="360"><tspan class="dots">. </tspan><tspan class="key">Location</tspan>:<tspan class="dots"> ............................... </tspan><tspan class="value">Sibiu, Romania</tspan></tspan>
-<tspan x="471" y="380"><tspan class="dots">.</tspan></tspan>
-<tspan x="471" y="400">- GitHub Stats<tspan class="dots"> -———————————————————————————————————————-—-</tspan></tspan>
-<tspan x="471" y="420"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">14 {Stars: 1}</tspan> | <tspan class="key">Followers</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">1</tspan></tspan>
-<tspan x="471" y="440"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">49</tspan> | <tspan class="key">Contributions (1y)</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">5</tspan></tspan>
+<text x="471" y="30" fill="#c9d1d9">
+<tspan x="471" y="30">robert@canciu<tspan class="dots"> -————————————————————————————————————————-—-</tspan></tspan>
+<tspan x="471" y="50"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> ............................................ </tspan><tspan class="value">Windows</tspan></tspan>
+<tspan x="471" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ..................... </tspan><tspan class="value">3 years, 9 months, 20 days</tspan></tspan>
+<tspan x="471" y="90"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">&quot;Lucian Blaga&quot; University of Sibiu</tspan></tspan>
+<tspan x="471" y="110"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">MSc, Advanced Computing Systems</tspan></tspan>
+<tspan x="471" y="130"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">IntelliJ IDEA, Visual Studio, VS Code</tspan></tspan>
+<tspan x="471" y="150"><tspan class="dots">.</tspan></tspan>
+<tspan x="471" y="170"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="dots"> ....... </tspan><tspan class="value">Python, C++, Java, C#, JS</tspan></tspan>
+<tspan x="471" y="190"><tspan class="dots">. </tspan><tspan class="key">Languages.Computer</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">HTML, CSS, GLSL, Batch</tspan></tspan>
+<tspan x="471" y="210"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">English, Romanian, German</tspan></tspan>
+<tspan x="471" y="230"><tspan class="dots">.</tspan></tspan>
+<tspan x="471" y="250"><tspan class="dots">. </tspan><tspan class="key">Interests.Software</tspan>:<tspan class="dots"> ....... </tspan><tspan class="value">AI, Compression, 3D Graphics</tspan></tspan>
+<tspan x="471" y="270"><tspan class="dots">. </tspan><tspan class="key">Projects.Featured</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">LZ77 Steganography, Solar System</tspan></tspan>
+<tspan x="471" y="290"><tspan class="dots">.</tspan></tspan>
+<tspan x="471" y="310">- Contact<tspan class="dots"> -————————————————————————————————————————————-—-</tspan></tspan>
+<tspan x="471" y="330"><tspan class="dots">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dots"> ................................... </tspan><tspan class="value">1Robert12002</tspan></tspan>
+<tspan x="471" y="350"><tspan class="dots">. </tspan><tspan class="key">Email</tspan>:<tspan class="dots"> ......................... </tspan><tspan class="value">robertcanciu4@gmail.com</tspan></tspan>
+<tspan x="471" y="370"><tspan class="dots">. </tspan><tspan class="key">Location</tspan>:<tspan class="dots"> ............................... </tspan><tspan class="value">Sibiu, Romania</tspan></tspan>
+<tspan x="471" y="390"><tspan class="dots">.</tspan></tspan>
+<tspan x="471" y="410">- GitHub Stats<tspan class="dots"> -———————————————————————————————————————-—-</tspan></tspan>
+<tspan x="471" y="430"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">14 </tspan> | <tspan class="key">Followers</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">1</tspan></tspan>
+<tspan x="471" y="450"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">50</tspan> | <tspan class="key">Contributions (1y)</tspan>:<tspan class="dots"> .... </tspan><tspan class="value">7</tspan></tspan>
 </text></svg>
