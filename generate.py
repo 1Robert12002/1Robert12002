@@ -33,7 +33,7 @@ PROFILE = [
     ("blank",),
     ("section", "Contact"),
     ("kv", "GitHub", USER),
-    ("kv", "Email", "robertcanciu4@gmail.com")
+    ("kv", "Email", "robertcanciu4@gmail.com"),
     ("kv", "Location", "Sibiu, Romania"),
     ("blank",),
     ("section", "GitHub Stats"),
