@@ -26,17 +26,18 @@ PROFILE = [
     ("blank",),
     ("kv", "Languages.Programming", "Python, C++, Java, C#, JS"),
     ("kv", "Languages.Computer", "HTML, CSS, GLSL, Batch"),
-    ("kv", "Languages.Real", "Romanian, English"),
+    ("kv", "Languages.Real", "English, Romanian, German"),
     ("blank",),
     ("kv", "Interests.Software", "AI, Compression, 3D Graphics"),
     ("kv", "Projects.Featured", "LZ77 Steganography, Solar System"),
     ("blank",),
     ("section", "Contact"),
     ("kv", "GitHub", USER),
+    ("kv", "Email", "robertcanciu4@gmail.com")
     ("kv", "Location", "Sibiu, Romania"),
     ("blank",),
     ("section", "GitHub Stats"),
-    ("pair", ("Repos", "{repos} {{Stars: {stars}}}"), ("Followers", "{followers}")),
+    ("pair", ("Repos", "{repos} "), ("Followers", "{followers}")),
     ("pair", ("Commits", "{commits}"), ("Contributions (1y)", "{contrib}")),
 ]
 
