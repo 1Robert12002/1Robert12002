@@ -37,7 +37,7 @@ PROFILE = [
     ("kv", "Location", "Sibiu, Romania"),
     ("blank",),
     ("section", "GitHub Stats"),
-    ("pair", ("Repos", "{repos} "), ("Followers", "{followers}")),
+    ("pair", ("Repos", "{repos}"), ("Followers", "{followers}")),
     ("pair", ("Commits", "{commits}"), ("Contributions (1y)", "{contrib}")),
 ]
 
